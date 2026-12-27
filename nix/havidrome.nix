@@ -69,7 +69,7 @@ let
     }:
     mkDerivation {
       pname = "havidrome-core";
-      version = "1.1.0.0";
+      version = "1.1.1.0";
       doHaddock = false;
       src = coreSource;
 
@@ -128,7 +128,7 @@ let
     }:
     mkDerivation {
       pname = "havidrome-tui";
-      version = "1.1.0.0";
+      version = "1.1.1.0";
       doHaddock = false;
       src = tuiSource;
 

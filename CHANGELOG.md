@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.1
+
+- Only play/pause, next and previous reach the player. A FaceTime call, Control
+  Center or a paired device no longer stops the player or jumps through a song.
+- A paused song carries the same symbol in the song list as in the bottom
+  strip, and the loading symbol turns while something is loading.
+
+Runs on Linux (x86_64, aarch64) and macOS (aarch64).
+
 ## 1.1.0
 
 - A Mac's media keys reach the player from anywhere on the machine: play/pause,

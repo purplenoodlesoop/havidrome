@@ -224,13 +224,14 @@ is concise, the wording the builder's own. A release claims every platform the
 flake builds for when it is made, without the player first being built or run  
 on each, and its changelog entry and its Release text each name them.
 
-Three releases exist. 1.0.0.0, under `v1.0.0.0`, came first and stays exactly  
+Four releases exist. 1.0.0.0, under `v1.0.0.0`, came first and stays exactly  
 as published, the macOS on x86\_64 it claimed included; nixpkgs has since  
 dropped that system. 1.0.0 follows it under `v1.0.0`, claiming Linux on  
 x86\_64 and aarch64, and macOS on aarch64, which the landing section names  
 too, and saying the x86\_64 macOS claim is gone. 1.1.0 follows that under  
 `v1.1.0`, once everything above has landed, claiming the same platforms as  
-1.0.0 and naming what has changed since it.
+1.0.0 and naming what has changed since it. 1.1.1 follows that under `v1.1.1`,  
+with what was mended since and the same platforms.
 
 CI, the GitHub page's description and topics, the license, author, maintainer  
 and homepage fields of the `.cabal` files, a security policy, a contributing  
@@ -368,7 +369,7 @@ it needs Nix and a Navidrome server, gives a Nix install command, and shows
 screenshots; below it, the README's earlier contents are unchanged.
 - Every screenshot is an image of the terminal showing a whole screen of the  
 player, and every artist, album and song in it is made up.
-- Every Haskell package in the repository has version 1.1.0.0.
+- Every Haskell package in the repository has version 1.1.1.0.
 - `CHANGELOG.md` at the repository's root has an entry for every release,  
 newest first.
 - The landing section, the newest changelog entry and the newest Release's  
